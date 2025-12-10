@@ -1,0 +1,16 @@
+/* Full-screen center layout */
+.app-container {
+  min-height: 100vh;            
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;   /* content starts a bit below */
+  align-items: center;
+  padding: 40px 20px;
+  background: #111;             /* dark background */
+}
+
+.app-title {
+  color: white;
+  font-size: 40px;
+  margin-bottom: 30px;
+}
